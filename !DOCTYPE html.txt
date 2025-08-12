@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Oficina da Imaginação - Inscrições</title>
+<style>
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #fff9f0;
+    color: #333;
+    margin: 0; padding: 0;
+  }
+  header {
+    background: #ffb347;
+    padding: 1.5rem;
+    text-align: center;
+    color: #fff;
+  }
+  header h1 {
+    margin: 0;
+    font-size: 1.8rem;
+  }
+  main {
+    max-width: 480px;
+    margin: 2rem auto;
+    padding: 1rem 2rem;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.1);
+  }
+  h2 {
+    text-align: center;
+    color: #ff6f61;
+  }
+  p.description {
+    text-align: center;
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+    color: #666;
+  }
+  form label {
+    display: block;
+    margin: 0.8rem 0 0.3rem;
+    font-weight: 600;
+  }
+  form input, form select {
+    width: 100%;
+    padding: 0.6rem;
+    font-size: 1rem;
+    border: 1.8px solid #ffb347;
+    border-radius: 4px;
+    outline-color: #ffb347;
+  }
+  form button {
+    margin-top: 1.5rem;
+    width: 100%;
+    background: #ff6f61;
+    color: white;
+    border: none;
+    padding: 0.9rem;
+    font-size: 1.1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  form button:hover {
+    background: #e6554f;
+  }
+  footer {
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.9rem;
+    color: #aaa;
+  }
+  @media(max-width: 520px) {
+    main {
+      margin: 1rem;
+      padding: 1rem;
+    }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Oficina da Imaginação</h1>
+  <p>Workshop Criativo – Arte em Uma Tarde</p>
+  <p>18 de Outubro | 13h00 – 17h00 | Jardim dos Cronistas</p>
+</header>
+
+<main>
+  <h2>Inscreve-te já!</h2>
+  <p class="description">
+    Preço: 2 000 MZN (materiais, coffee break e certificado incluídos)
+  </p>
+
+  <form action="https://formspree.io/f/xanbvbjr" method="POST">
+    <label for="nome">Nome completo</label>
+    <input type="text" id="nome" name="nome" required placeholder="O teu nome" />
+
+    <label for="email">Email</label>
+    <input type="email" id="email" name="_replyto" required placeholder="email@exemplo.com" />
+
+    <label for="telefone">Telefone</label>
+    <input type="tel" id="telefone" name="telefone" required placeholder="+258 8XX XXX XXX" />
+
+    <label for="pagamento">Forma de pagamento</label>
+    <select id="pagamento" name="pagamento" required>
+      <option value="" disabled selected>Seleciona uma opção</option>
+      <option value="M-Pesa">M-Pesa</option>
+      <option value="Depósito bancário">Depósito bancário</option>
+      <option value="Pagamento presencial">Pagamento presencial</option>
+    </select>
+
+    <!-- Campo oculto para evitar spam -->
+    <input type="text" name="_gotcha" style="display:none" />
+
+    <button type="submit">Quero participar!</button>
+  </form>
+</main>
+
+<footer>
+  © 2025 Oficina da Imaginação - Todos os direitos reservados
+</footer>
+</body>
+</html>
